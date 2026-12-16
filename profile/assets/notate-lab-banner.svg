@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">notate-lab — Context Intelligence Infrastructure</title>
+  <desc id="desc">A collaborative network of compact Context Language Models connecting context services, AI models, agents, data, and execution environments.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071426"/><stop offset=".55" stop-color="#102b49"/><stop offset="1" stop-color="#101a35"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38bdf8" stop-opacity=".15"/><stop offset=".5" stop-color="#38bdf8" stop-opacity=".85"/><stop offset="1" stop-color="#a78bfa" stop-opacity=".25"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#38bdf8" stop-opacity=".22"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="360" rx="22" fill="url(#bg)"/>
+  <circle cx="930" cy="170" r="260" fill="url(#glow)"/>
+  <g fill="none" stroke="url(#line)" stroke-width="2">
+    <path d="M760 180 L860 85 L1010 115 L1110 55 M760 180 L870 260 L1040 235 L1140 300 M860 85 L870 260 M1010 115 L1040 235 M860 85 L1110 55 M870 260 L1140 300"/>
+    <path d="M760 180 L820 180 L860 85 M820 180 L870 260 M820 180 L1010 115 M820 180 L1040 235"/>
+  </g>
+  <g fill="#0b2038" stroke="#38bdf8" stroke-width="2">
+    <circle cx="760" cy="180" r="15"/><circle cx="860" cy="85" r="11"/><circle cx="870" cy="260" r="11"/>
+    <circle cx="1010" cy="115" r="11"/><circle cx="1040" cy="235" r="11"/><circle cx="1110" cy="55" r="8"/><circle cx="1140" cy="300" r="8"/>
+  </g>
+  <g fill="#c7eaff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" letter-spacing="1.5">
+    <text x="832" y="58">CLM NETWORK</text><text x="888" y="285">CONTEXT SERVICES</text>
+    <text x="1020" y="91">LLMs</text><text x="1052" y="258">AGENTS &amp; DATA</text>
+  </g>
+  <g fill="#e6f4ff" font-family="Inter,Segoe UI,Arial,sans-serif">
+    <text x="72" y="116" font-size="18" letter-spacing="5" fill="#7dd3fc">NOTATE-LAB</text>
+    <text x="68" y="176" font-size="39" font-weight="700">Context Intelligence</text>
+    <text x="68" y="222" font-size="39" font-weight="700">Infrastructure</text>
+    <text x="72" y="276" font-size="17" fill="#a9c3dc">Collaborative Intelligence Powered by CLM Networks</text>
+  </g>
+  <path d="M72 316 H600" stroke="#38bdf8" stroke-opacity=".65" stroke-width="2"/>
+</svg>
