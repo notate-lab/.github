@@ -36,9 +36,7 @@ notate-labは、コンピューティングシステムの内部動作をモデ�
 
 ### Projects
 
-#### Interactive Simulators
-
-**[ComputeScope](https://github.com/notate-lab/ComputeScope)**  
+#### Interactive Simulators：[**ComputeScope**](https://github.com/notate-lab/ComputeScope)  
 GPU演算、CPU処理、ストレージI/O、Linux Kernelなどの実行特性をブラウザー上で検証するインタラクティブなシミュレーター群。並列実行方式や処理条件を変え、処理時間、待ち時間、リソース利用率、ボトルネックなどの変化を可視化する。eBPF JSONトレースの取り込みや、モデル上の条件を変更するWhat-if分析にも取り組む。
 
 #### [SLM](https://github.com/notate-lab/SLM)
@@ -82,9 +80,7 @@ The current emphasis is on GPU computation, CPU execution, LLM inference, storag
 
 ### Projects
 
-#### Interactive Simulators
-
-**[ComputeScope](https://github.com/notate-lab/ComputeScope)**  
+#### Interactive Simulators: [**ComputeScope**](https://github.com/notate-lab/ComputeScope)  
 A collection of browser-based interactive simulators for exploring GPU computation, CPU execution, storage I/O, and Linux kernel behavior. Change execution strategies and workload conditions to inspect processing time, waiting time, resource utilization, and bottlenecks. The project also explores importing eBPF JSON traces and performing model-based what-if analysis.
 
 #### [SLM](https://github.com/notate-lab/SLM)
