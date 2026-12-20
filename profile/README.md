@@ -45,10 +45,7 @@ GPU演算、CPU処理、ストレージI/O、Linux Kernelなどの実行特性�
 
 SLM（Small Language Model）を基盤に、特定のシステム機能や実行特性の分析・推定に特化した小型モデルを研究する。CLM（Context Language Model）はその専門化の方向性の一つであり、システム構成、ワークロード、実行状態、トレースなどを手掛かりに、実行特性の推定、ボトルネック分析、シナリオ評価、最適化候補の探索などを担う。
 
-**[SynMini Router](https://github.com/notate-lab/synmini_router)**  
-CLMを用いたコンテキスト分析と処理ルーティングの研究・実装。小型の専門モデルによる特徴抽出、判断、処理先選択などを探求する。
-
-#### Additional Projects
+#### [Additional Projects](additional-projects/README.md)
 
 **[Runtime](https://github.com/notate-lab/onnxruntime-tmac-2bit-avx2)** — 2-bit T-MAC AVX2カーネルをONNX Runtimeに組み込み、CPU環境における低ビット量子化モデルの効率的な実行を探求する。
 
@@ -101,8 +98,6 @@ A collection of browser-based interactive simulators for exploring GPU computati
 #### SLM
 
 Research into Small Language Models (SLMs), with an emphasis on compact models specialized in analyzing and estimating system functions and execution characteristics. CLM (Context Language Model) represents one direction of this specialization: using system configurations, workloads, execution states, and traces for execution estimation, bottleneck analysis, scenario evaluation, and exploration of optimization candidates.
-
-**[SynMini Router](https://github.com/notate-lab/synmini_router)** — Research and implementation of CLM-powered context analysis and processing routes, including feature extraction, decisions, and target selection using compact specialized models.
 
 #### Additional Projects
 
