@@ -41,7 +41,7 @@ notate-labは、コンピューティングシステムの内部動作をモデ�
 **[ComputeScope](https://github.com/notate-lab/ComputeScope)**  
 GPU演算、CPU処理、ストレージI/O、Linux Kernelなどの実行特性をブラウザー上で検証するインタラクティブなシミュレーター群。並列実行方式や処理条件を変え、処理時間、待ち時間、リソース利用率、ボトルネックなどの変化を可視化する。eBPF JSONトレースの取り込みや、モデル上の条件を変更するWhat-if分析にも取り組む。
 
-#### SLM
+#### [SLM](https://github.com/notate-lab/SLM)
 
 SLM（Small Language Model）を基盤に、特定のシステム機能や実行特性の分析・推定に特化した小型モデルを研究する。CLM（Context Language Model）はその専門化の方向性の一つであり、システム構成、ワークロード、実行状態、トレースなどを手掛かりに、実行特性の推定、ボトルネック分析、シナリオ評価、最適化候補の探索などを担う。
 
@@ -87,7 +87,7 @@ The current emphasis is on GPU computation, CPU execution, LLM inference, storag
 **[ComputeScope](https://github.com/notate-lab/ComputeScope)**  
 A collection of browser-based interactive simulators for exploring GPU computation, CPU execution, storage I/O, and Linux kernel behavior. Change execution strategies and workload conditions to inspect processing time, waiting time, resource utilization, and bottlenecks. The project also explores importing eBPF JSON traces and performing model-based what-if analysis.
 
-#### SLM
+#### [SLM](https://github.com/notate-lab/SLM)
 
 Research into Small Language Models (SLMs), with an emphasis on compact models specialized in analyzing and estimating system functions and execution characteristics. CLM (Context Language Model) represents one direction of this specialization: using system configurations, workloads, execution states, and traces for execution estimation, bottleneck analysis, scenario evaluation, and exploration of optimization candidates.
 
