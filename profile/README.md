@@ -47,14 +47,6 @@ SLM（Small Language Model）を基盤に、特定のシステム機能や実行
 
 #### [Additional Projects](additional-projects/README.md)
 
-**[Runtime](https://github.com/notate-lab/onnxruntime-tmac-2bit-avx2)** — 2-bit T-MAC AVX2カーネルをONNX Runtimeに組み込み、CPU環境における低ビット量子化モデルの効率的な実行を探求する。
-
-**[ContextBridge](https://github.com/notate-lab/ContextBridge)** — AIエージェントの作業ログをSQLiteに集約し、検索・再利用するためのコンテキスト基盤。
-
-**[TokenCat](https://github.com/notate-lab/TokenCat)** — エージェントのログやツール実行結果を分析し、コンテキスト圧縮とトークン削減の可能性を評価・実行する。
-
-**[MeshFox](https://github.com/notate-lab/MeshFox)** — cr-sqlite（CRDT）を利用し、複数端末に分散したSQLiteデータの変更を同期・マージする。
-
 ### 開発の考え方
 
 - **Interactive by design** — 条件を変え、結果の変化をその場で観察できること。
@@ -99,15 +91,7 @@ A collection of browser-based interactive simulators for exploring GPU computati
 
 Research into Small Language Models (SLMs), with an emphasis on compact models specialized in analyzing and estimating system functions and execution characteristics. CLM (Context Language Model) represents one direction of this specialization: using system configurations, workloads, execution states, and traces for execution estimation, bottleneck analysis, scenario evaluation, and exploration of optimization candidates.
 
-#### Additional Projects
-
-**[Runtime](https://github.com/notate-lab/onnxruntime-tmac-2bit-avx2)** — Integrates 2-bit T-MAC AVX2 kernels into ONNX Runtime to explore efficient execution of low-bit quantized models on CPUs.
-
-**[ContextBridge](https://github.com/notate-lab/ContextBridge)** — A SQLite-based context layer for collecting, searching, and reusing AI agent activity logs.
-
-**[TokenCat](https://github.com/notate-lab/TokenCat)** — Analyzes agent logs and tool outputs to evaluate and apply context compression and token reduction.
-
-**[MeshFox](https://github.com/notate-lab/MeshFox)** — Synchronizes and merges changes across SQLite databases distributed across devices using cr-sqlite (CRDT).
+#### [Additional Projects](additional-projects/README.md)
 
 ### Engineering principles
 
