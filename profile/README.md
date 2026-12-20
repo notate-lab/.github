@@ -41,27 +41,22 @@ notate-labは、コンピューティングシステムの内部動作をモデ�
 **[ComputeScope](https://github.com/notate-lab/ComputeScope)**  
 GPU演算、CPU処理、ストレージI/O、Linux Kernelなどの実行特性をブラウザー上で検証するインタラクティブなシミュレーター群。並列実行方式や処理条件を変え、処理時間、待ち時間、リソース利用率、ボトルネックなどの変化を可視化する。eBPF JSONトレースの取り込みや、モデル上の条件を変更するWhat-if分析にも取り組む。
 
-#### Specialized Intelligence & Runtime
+#### SLM
+
+SLM（Small Language Model）を基盤に、特定のシステム機能や実行特性の分析・推定に特化した小型モデルを研究する。CLM（Context Language Model）はその専門化の方向性の一つであり、システム構成、ワークロード、実行状態、トレースなどを手掛かりに、実行特性の推定、ボトルネック分析、シナリオ評価、最適化候補の探索などを担う。
 
 **[SynMini Router](https://github.com/notate-lab/synmini_router)**  
 CLMを用いたコンテキスト分析と処理ルーティングの研究・実装。小型の専門モデルによる特徴抽出、判断、処理先選択などを探求する。
 
-**[Runtime](https://github.com/notate-lab/onnxruntime-tmac-2bit-avx2)**  
-2-bit T-MAC AVX2カーネルをONNX Runtimeに組み込み、CPU環境における低ビット量子化モデルの効率的な実行を探求する。
+#### Additional Projects
 
-#### Context & Data Infrastructure
+**[Runtime](https://github.com/notate-lab/onnxruntime-tmac-2bit-avx2)** — 2-bit T-MAC AVX2カーネルをONNX Runtimeに組み込み、CPU環境における低ビット量子化モデルの効率的な実行を探求する。
 
 **[ContextBridge](https://github.com/notate-lab/ContextBridge)** — AIエージェントの作業ログをSQLiteに集約し、検索・再利用するためのコンテキスト基盤。
 
 **[TokenCat](https://github.com/notate-lab/TokenCat)** — エージェントのログやツール実行結果を分析し、コンテキスト圧縮とトークン削減の可能性を評価・実行する。
 
 **[MeshFox](https://github.com/notate-lab/MeshFox)** — cr-sqlite（CRDT）を利用し、複数端末に分散したSQLiteデータの変更を同期・マージする。
-
-### CLM — システム機能に特化した小型モデル
-
-CLM（Context Language Model）は、汎用的な会話を目的とするモデルではなく、特定のシステム機能や実行特性の模擬・推定・分析に特化した小型モデルである。システム構成、ワークロード、実行状態、トレースなどを手掛かりに、対象を限定した分析や判断を担う。
-
-想定する役割は、実行特性の推定、ボトルネック分析、シナリオ評価、最適化候補の探索などである。複数の専門CLMが連携することで、CPU・GPU・メモリ・I/Oなど複数要素にまたがる分析を支援する。CLMはシミュレーターそのものと同義ではなく、シミュレーションやシステム分析を補助・拡張する知能レイヤーとして位置づける。
 
 ### 開発の考え方
 
@@ -103,25 +98,21 @@ The current emphasis is on GPU computation, CPU execution, LLM inference, storag
 **[ComputeScope](https://github.com/notate-lab/ComputeScope)**  
 A collection of browser-based interactive simulators for exploring GPU computation, CPU execution, storage I/O, and Linux kernel behavior. Change execution strategies and workload conditions to inspect processing time, waiting time, resource utilization, and bottlenecks. The project also explores importing eBPF JSON traces and performing model-based what-if analysis.
 
-#### Specialized Intelligence & Runtime
+#### SLM
+
+Research into Small Language Models (SLMs), with an emphasis on compact models specialized in analyzing and estimating system functions and execution characteristics. CLM (Context Language Model) represents one direction of this specialization: using system configurations, workloads, execution states, and traces for execution estimation, bottleneck analysis, scenario evaluation, and exploration of optimization candidates.
 
 **[SynMini Router](https://github.com/notate-lab/synmini_router)** — Research and implementation of CLM-powered context analysis and processing routes, including feature extraction, decisions, and target selection using compact specialized models.
 
-**[Runtime](https://github.com/notate-lab/onnxruntime-tmac-2bit-avx2)** — Integrates 2-bit T-MAC AVX2 kernels into ONNX Runtime to explore efficient execution of low-bit quantized models on CPUs.
+#### Additional Projects
 
-#### Context & Data Infrastructure
+**[Runtime](https://github.com/notate-lab/onnxruntime-tmac-2bit-avx2)** — Integrates 2-bit T-MAC AVX2 kernels into ONNX Runtime to explore efficient execution of low-bit quantized models on CPUs.
 
 **[ContextBridge](https://github.com/notate-lab/ContextBridge)** — A SQLite-based context layer for collecting, searching, and reusing AI agent activity logs.
 
 **[TokenCat](https://github.com/notate-lab/TokenCat)** — Analyzes agent logs and tool outputs to evaluate and apply context compression and token reduction.
 
 **[MeshFox](https://github.com/notate-lab/MeshFox)** — Synchronizes and merges changes across SQLite databases distributed across devices using cr-sqlite (CRDT).
-
-### CLM — Compact models for specialized system functions
-
-A CLM (Context Language Model) is a compact model specialized in emulating, estimating, or analyzing a defined system function or execution characteristic — rather than serving as a general-purpose conversational model. It can use system configurations, workloads, execution states, and traces to perform focused analysis and decision tasks.
-
-Potential roles include execution estimation, bottleneck analysis, scenario evaluation, and exploration of optimization candidates. Multiple specialized CLMs may collaborate across components such as CPUs, GPUs, memory, and I/O. CLMs are not the simulators themselves; they form an intelligence layer that can support and extend simulation and system analysis.
 
 ### Engineering principles
 
